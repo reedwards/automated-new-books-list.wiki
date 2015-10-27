@@ -29,7 +29,7 @@ Add removeBibs.sh, analysis.sh, analysis2bibs.sh, and split.sh to your Primo cro
 
 Notes:
 
-1. You will need to create 3 new directories - /exlibris/primo/newTitles,  /exlibris/primo/newTitles/records, and /exlibris/primo/newTitles/newBooks
+1. You will need to create 3 new directories on your Primo Linux server- /exlibris/primo/newTitles,  /exlibris/primo/newTitles/records, and /exlibris/primo/newTitles/newBooks
 
 2. When you copy the 4 shell scripts over to /exlibris/primo/newTitles, you will need to make them executable by issuing the chmod command, for example: chmod 755 analysis.sh
 
