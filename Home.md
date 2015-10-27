@@ -24,6 +24,6 @@ Step 2: Create a free Box.com account.
 
 Step 3: Subscribe to your Alma Analysis and add the folder upload email as a Preferred Email, in order to send the text attachment to your Box.com account directory.
 
-Step 4: Copy the code and add the 4 scripts to your Primo crontab
+Step 4: Copy the code and add the 4 scripts to your Primo crontab.
 
 Step 5: Customize Primo Back Office.
