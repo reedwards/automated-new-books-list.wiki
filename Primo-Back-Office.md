@@ -24,15 +24,15 @@ Step 5: Customize Primo Back Office:
 
 > > h. Customize the local facet normalization rule.
 
-(e) Create a load pipe.
+> (e) Create a load pipe.
 
-(f) Create a delete pipe.
+> (f) Create a delete pipe.
 
-(g) Schedule the load and delete pipes.
+> (g) Schedule the load and delete pipes.
 
-(h) Create a new scope value.
+> (h) Create a new scope value.
 
-(i) Add the scope value to your default and other search scopes.
+> (i) Add the scope value to your default and other search scopes.
 
 Notes: 
 
