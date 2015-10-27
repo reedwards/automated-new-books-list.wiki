@@ -24,12 +24,12 @@ Special thanks go to my supervisor, Joe and colleagues for helping me get this t
 
 Our [process](https://cloud.githubusercontent.com/assets/15346304/10766824/7f731940-7c96-11e5-9697-3f96376b2477.png) is outlined in the steps below:
 
-Step 1: Create the [Custom Alma Analysis](https://github.com/reedwards/automated-new-books-list/wiki/Custom Alma Analysis).
+Step 1: Create the [Alma Analysis](https://github.com/reedwards/automated-new-books-list/wiki/Custom Alma Analysis).
 
-Step 2: Create a [free Box.com account](https://github.com/reedwards/automated-new-books-list/wiki/Free-Box.com-account).
+Step 2: Create a free [Box.com account](https://github.com/reedwards/automated-new-books-list/wiki/Free-Box.com-account).
 
-Step 3: [Subscribe](https://github.com/reedwards/automated-new-books-list/wiki/Subscribe-to-Alma-Analysis) to your Alma Analysis.
+Step 3: [Manage](https://github.com/reedwards/automated-new-books-list/wiki/Subscribe-to-Alma-Analysis) your Alma Analysis.
 
 Step 4: Get the [code](https://github.com/reedwards/automated-new-books-list/wiki/Code).
 
-Step 5: Customize the [Primo Back Office](https://github.com/reedwards/automated-new-books-list/wiki/Primo-Back-Office).
+Step 5: Customize the Primo [Back Office](https://github.com/reedwards/automated-new-books-list/wiki/Primo-Back-Office).
