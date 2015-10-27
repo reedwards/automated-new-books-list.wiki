@@ -22,7 +22,7 @@ Step 1: Create the [Custom Alma Analysis](https://github.com/reedwards/automated
 
 Step 2: Create a [free Box.com account](https://github.com/reedwards/automated-new-books-list/wiki/Free-Box.com-account).
 
-Step 3: Subscribe to your Alma Analysis.
+Step 3: [Subscribe](https://github.com/reedwards/automated-new-books-list/wiki/Subscribe-to-Alma-Analysis) to your Alma Analysis.
 
 Step 4: Copy the 4 scripts and add them to your Primo crontab.
 
