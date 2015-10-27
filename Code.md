@@ -1,4 +1,4 @@
-Step 4: Copy the code:
+Step 4: Copy the code to /exlibris/primo/newTitles:
 
 > [analysis.sh](https://github.com/reedwards/automated-new-books-list/blob/master/analysis.sh)
 
