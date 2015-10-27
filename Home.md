@@ -20,7 +20,7 @@ Our process is outlined in the steps below:
 
 Step 1: Create the [Custom Alma Analysis](https://github.com/reedwards/automated-new-books-list/wiki/Custom Alma Analysis).
 
-Step 2: Create a free Box.com account.
+Step 2: Create a [free Box.com account](https://github.com/reedwards/automated-new-books-list/wiki/Free-Box.com-account).
 
 Step 3: Subscribe to your Alma Analysis and add the folder upload email as a Preferred Email, in order to send the text attachment to your Box.com account directory.
 
