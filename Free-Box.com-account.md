@@ -4,7 +4,7 @@ Step 2: Create a free Box.com account: https://app.box.com/signup/personal After
 
 > (b). Create a new [folder](https://cloud.githubusercontent.com/assets/15346304/10766407/9dd6017e-7c94-11e5-975b-b86847740830.png)
 
-> (c). Change the folder properties, specifically the ability to [email files to this folder(https://cloud.githubusercontent.com/assets/15346304/10766458/e5599524-7c94-11e5-9887-9507c0c84afd.png) and the folder’s email options, including the ability to [overwrite same-name files(https://cloud.githubusercontent.com/assets/15346304/10766415/ae341484-7c94-11e5-8567-c3fdcc173055.png) .
+> (c). Change the folder properties, specifically the ability to [email files to this folder](https://cloud.githubusercontent.com/assets/15346304/10766458/e5599524-7c94-11e5-9887-9507c0c84afd.png) and the folder’s email options, including the ability to [overwrite same-name files](https://cloud.githubusercontent.com/assets/15346304/10766415/ae341484-7c94-11e5-8567-c3fdcc173055.png) .
 
 Notes:
 
