@@ -1,11 +1,11 @@
 **Title**: Automated New Books List for Primo
 
 **Created by:** 
-> Ryan Edwards
-> Digital Access and Systems Librarian
-Getty Research Institute
-Los Angeles, CA
-reedwards@getty.edu 
+> Ryan Edwards<br/>
+> Digital Access and Systems Librarian<br/>
+> Getty Research Institute<br/>
+> Los Angeles, CA<br/>
+> reedwards@getty.edu 
 
 **Date:** October 27, 2015
 
