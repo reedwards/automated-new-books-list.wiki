@@ -1,12 +1,12 @@
 Step 5: Customize Primo Back Office:
 
-(a) Create a new file splitter.
+> (a) Create a new file splitter.
 
-(b) Modify the file splitter parameters.
+> (b) Modify the file splitter parameters.
 
-(c) Create a new data source.
+> (c) Create a new data source.
 
-(d) Create a copy of your existing Alma normalization rules and customize:
+> (d) Create a copy of your existing Alma normalization rules and customize:
 
 a. Disable the control_alma_id normalization rule.
 
