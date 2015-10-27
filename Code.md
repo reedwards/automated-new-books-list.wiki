@@ -1,10 +1,15 @@
 Step 4: Copy the code:
 
 > [analysis.sh](https://github.com/reedwards/automated-new-books-list/blob/master/analysis.sh)
+
 > [analysis2bibs.sh](https://github.com/reedwards/automated-new-books-list/blob/master/analysis2bibs.sh)
+
 > [record_split.xsl](https://github.com/reedwards/automated-new-books-list/blob/master/record_split.xsl)
+
 > [removeBibs.sh](https://github.com/reedwards/automated-new-books-list/blob/master/removeBibs.sh)
+
 > [report_js.xsl](https://github.com/reedwards/automated-new-books-list/blob/master/report_js.xsl)
+
 > [split.sh](https://github.com/reedwards/automated-new-books-list/blob/master/split.sh)
 
 Add the 4 scripts to your Primo crontab (We choose to run them every day except Sundays, as most Sundays, ExLibris performs Alma system maintenance. We run the 4 scripts in the late morning.  Of the 4 scripts, removeBibs.sh should run first, followed by the scheduled delete pipe.  Then, analysis.sh, analysis2bibs.sh, and split.sh should be run.  Then, finally, we run our load pipe. ):
