@@ -15,15 +15,14 @@
 
 Special thanks go to my supervisor, Joe and colleagues for helping me get this to work:
 
-> Joseph Shubitowski, Head, Library Info. Systems
-
-> Ruth Cuadra, Bus Applications Administrator
-
-> Joshua Gomez, Software Engineer Sr
-
+> Joseph Shubitowski, Head, Library Info. Systems<br/>
+> Ruth Cuadra, Bus Applications Administrator<br/>
+> Joshua Gomez, Software Engineer Sr<br/>
 > Lawrence Olliffe, Software Engineer
 
 **Working New Books List:** http://primo.getty.edu/primo_library/libweb/action/search.do?fn=search&ct=search&initialSearch=true&mode=Basic&tab=all_gri&indx=1&dum=true&srt=rank&vid=GRI&frbg=&vl%28freeText0%29=getty_newbooks&scp.scps=scope%3A%28GETTY_NEWBOOKS%29%2Cscope%3A%28GRI_RA%29&vl%2880431211UI1%29=all_items&vl%281UIStartWith0%29=contains&vl%2821781791UI0%29=any&vl%2821781791UI0%29=title&vl%2821781791UI0%29=any
+
+Note: You will need to copy the attached saxon9he.jar file to the following directory: /exlibris/primo/newTitles
 
 Our [process](https://cloud.githubusercontent.com/assets/15346304/10766824/7f731940-7c96-11e5-9697-3f96376b2477.png) is outlined in the steps below:
 
