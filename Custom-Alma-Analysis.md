@@ -12,5 +12,7 @@ Filters:
 Location Code is not equal to / is not in ORDERXREC
 
 Notes: 
+
 1. Our Receiving_Date filter is set to 7 days, but the filter could include any number of X days.
+
 2. You will need to replace {your_institution} with your institution.
