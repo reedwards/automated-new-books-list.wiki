@@ -2,7 +2,6 @@
 
 **Created by:** 
 > Ryan Edwards
-
 > Digital Access and Systems Librarian
 Getty Research Institute
 Los Angeles, CA
