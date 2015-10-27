@@ -1,1 +1,1 @@
-Step 3: Subscribe to your Alma Analysis and add the folder upload email as a Preferred Email, in order to send the text attachment to your Box.com account directory.
+Step 3: [Subscribe to your Alma Analysis](https://cloud.githubusercontent.com/assets/15346304/10766495/0c2daf78-7c95-11e5-8d50-61b49828abec.png) and add the folder upload email as a Preferred Email, in order to send the text attachment to your Box.com account directory.
