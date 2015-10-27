@@ -15,15 +15,15 @@ Step 4: Copy the code:
 Add the 4 scripts to your Primo crontab (We choose to run them every day except Sundays, as most Sundays, ExLibris performs Alma system maintenance. We run the 4 scripts in the late morning.  Of the 4 scripts, removeBibs.sh should run first, followed by the scheduled delete pipe.  Then, analysis.sh, analysis2bibs.sh, and split.sh should be run.  Then, finally, we run our load pipe. ):
 ###################################
 
-run the scripts for New Books pipes in Primo
+> run the scripts for New Books pipes in Primo
 
-00 00 * * 1-6 /exlibris/primo/newTitles/removeBibs.sh
+> 00 00 * * 1-6 /exlibris/primo/newTitles/removeBibs.sh
 
-15 00 * * 1-6 /exlibris/primo/newTitles/analysis.sh
+> 15 00 * * 1-6 /exlibris/primo/newTitles/analysis.sh
 
-20 00 * * 1-6 /exlibris/primo/newTitles/analysis2bibs.sh
+> 20 00 * * 1-6 /exlibris/primo/newTitles/analysis2bibs.sh
 
-30 00 * * 1-6 /exlibris/primo/newTitles/split.sh
+> 30 00 * * 1-6 /exlibris/primo/newTitles/split.sh
 
 Notes:
 1.	You will need to create 3 new directories - /exlibris/primo/newTitles,  /exlibris/primo/newTitles/records, and /exlibris/primo/newTitles/newBooks
