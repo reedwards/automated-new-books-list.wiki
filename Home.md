@@ -9,7 +9,7 @@
 
 **Date:** October 27, 2015
 
-**Problem:** There is no New Books feature in Primo like we used to have in Voyager.  Furthermore, one can only search an Alma RSS feed and sort by author/title/date in Internet Explorer 7 natively.
+**Problem:** There is no New Books feature in Primo like we used to have in [Voyager](https://cloud.githubusercontent.com/assets/15346304/10766842/96c6977a-7c96-11e5-9ec3-5c12ca0b34c6.png).  Furthermore, one can only search an Alma RSS feed and sort by author/title/date in Internet Explorer 7 natively.
 
 **Solution**: We devised a means to create an automated New Books list for Primo, which appears in both our default and Recent Acquisitions search scopes.  Our New Books list uses a custom Alma Analysis to retrieve a list of Alma MMSIDs for books received in the last 7 days.  The Alma Analysis is scheduled to run daily and emails the list of Alma MMSIDS as a .txt attachment to our cloud based Box.com email address.  Next, a custom shell script retrieves the list of Alma MMSIDs for new books via FTP from our Box.com account.  Other custom shell scripts then loop through the list of MMSIDs calling the Alma Bibs API to retrieve the bibliographic records, and format and output the bibliographic records to our harvesting pipe in Primo.  
 
