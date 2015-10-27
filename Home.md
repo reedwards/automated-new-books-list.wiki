@@ -18,7 +18,7 @@ Working New Books List: http://primo.getty.edu/primo_library/libweb/action/searc
 
 Our process is outlined in the steps below:
 
-Step 1: Create the custom Alma Analysis.
+Step 1: Create the [Custom Alma Analysis](https://github.com/reedwards/automated-new-books-list/wiki/Custom Alma Analysis).
 
 Step 2: Create a free Box.com account.
 
