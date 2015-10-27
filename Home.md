@@ -34,4 +34,4 @@ Step 3: [Subscribe](https://github.com/reedwards/automated-new-books-list/wiki/S
 
 Step 4: Copy the [code](https://github.com/reedwards/automated-new-books-list/wiki/Code) and add them to your Primo crontab.
 
-Step 5: Customize Primo Back Office.
+Step 5: Customize [Primo Back Office](https://github.com/reedwards/automated-new-books-list/wiki/Primo-Back-Office).
