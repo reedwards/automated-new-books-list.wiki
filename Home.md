@@ -15,3 +15,15 @@ Solution: We devised a means to create an automated New Books list for Primo, wh
 Special thanks go to my supervisor Joseph Shubitowski, Head, Library Info. Systems, and my colleagues, Ruth Cuadra, Bus Applications Administrator, Joshua Gomez, Software Engineer Sr, and Lawrence Olliffe, Software Engineer for helping me get this to work.
 
 Working New Books List: http://primo.getty.edu/primo_library/libweb/action/search.do?fn=search&ct=search&initialSearch=true&mode=Basic&tab=all_gri&indx=1&dum=true&srt=rank&vid=GRI&frbg=&vl%28freeText0%29=getty_newbooks&scp.scps=scope%3A%28GETTY_NEWBOOKS%29%2Cscope%3A%28GRI_RA%29&vl%2880431211UI1%29=all_items&vl%281UIStartWith0%29=contains&vl%2821781791UI0%29=any&vl%2821781791UI0%29=title&vl%2821781791UI0%29=any
+
+Our process is outlined in the steps below:
+
+Step 1: Create the custom Alma Analysis.
+
+Step 2: Create a free Box.com account.
+
+Step 3: Subscribe to your Alma Analysis and add the folder upload email as a Preferred Email, in order to send the text attachment to your Box.com account directory.
+
+Step 4: Copy the code and add the 4 scripts to your Primo crontab
+
+Step 5: Customize Primo Back Office.
