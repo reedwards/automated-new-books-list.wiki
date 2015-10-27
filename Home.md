@@ -30,6 +30,6 @@ Step 2: Create a [free Box.com account](https://github.com/reedwards/automated-n
 
 Step 3: [Subscribe](https://github.com/reedwards/automated-new-books-list/wiki/Subscribe-to-Alma-Analysis) to your Alma Analysis.
 
-Step 4: Copy the [code](https://github.com/reedwards/automated-new-books-list/wiki/Code) and add them to your Primo crontab.
+Step 4: [Get the code](https://github.com/reedwards/automated-new-books-list/wiki/Code) and 4 shell scripts to your Primo crontab.
 
 Step 5: Customize the [Primo Back Office](https://github.com/reedwards/automated-new-books-list/wiki/Primo-Back-Office).
