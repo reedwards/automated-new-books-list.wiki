@@ -1,4 +1,4 @@
-Step 5: Customize Primo Back Office:
+Step 5: Customize the Primo Back Office:
 
 > (a) Create a new file splitter.
 
