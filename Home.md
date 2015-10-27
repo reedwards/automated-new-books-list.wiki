@@ -24,6 +24,6 @@ Step 2: Create a [free Box.com account](https://github.com/reedwards/automated-n
 
 Step 3: Subscribe to your Alma Analysis.
 
-Step 4: Copy the code and add the 4 scripts to your Primo crontab.
+Step 4: Copy the 4 scripts and add them to your Primo crontab.
 
 Step 5: Customize Primo Back Office.
