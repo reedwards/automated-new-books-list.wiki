@@ -1,16 +1,16 @@
-Title: Automated New Books List for Primo
+**Title**: Automated New Books List for Primo
 
-Created by: 
+**Created by:** 
 Ryan Edwards
 Digital Access and Systems Librarian
 Getty Research Institute
 reedwards@getty.edu 
 
-Date: October 27, 2015
+**Date:** October 27, 2015
 
-Problem: There is no New Books feature in Primo like we used to have in Voyager.  Furthermore, one can only search an Alma RSS feed and sort by author/title/date in Internet Explorer 7 natively.
+**Problem:** There is no New Books feature in Primo like we used to have in Voyager.  Furthermore, one can only search an Alma RSS feed and sort by author/title/date in Internet Explorer 7 natively.
 
-Solution: We devised a means to create an automated New Books list for Primo, which appears in both our default and Recent Acquisitions search scopes.  Our New Books list uses a custom Alma Analysis to retrieve a list of Alma MMSIDs for books received in the last 7 days.  The Alma Analysis is scheduled to run daily and emails the list of Alma MMSIDS as a .txt attachment to our cloud based Box.com email address.  Next, a custom shell script retrieves the list of Alma MMSIDs for new books via FTP from our Box.com account.  Other custom shell scripts then loop through the list of MMSIDs calling the Alma Bibs API to retrieve the bibliographic records, and format and output the bibliographic records to our harvesting pipe in Primo.  
+**Solution**: We devised a means to create an automated New Books list for Primo, which appears in both our default and Recent Acquisitions search scopes.  Our New Books list uses a custom Alma Analysis to retrieve a list of Alma MMSIDs for books received in the last 7 days.  The Alma Analysis is scheduled to run daily and emails the list of Alma MMSIDS as a .txt attachment to our cloud based Box.com email address.  Next, a custom shell script retrieves the list of Alma MMSIDs for new books via FTP from our Box.com account.  Other custom shell scripts then loop through the list of MMSIDs calling the Alma Bibs API to retrieve the bibliographic records, and format and output the bibliographic records to our harvesting pipe in Primo.  
 
 Special thanks go to my supervisor, Joe and colleagues for helping me get this to work:
 
@@ -22,7 +22,7 @@ Special thanks go to my supervisor, Joe and colleagues for helping me get this t
 
 > Lawrence Olliffe, Software Engineer
 
-Working New Books List: http://primo.getty.edu/primo_library/libweb/action/search.do?fn=search&ct=search&initialSearch=true&mode=Basic&tab=all_gri&indx=1&dum=true&srt=rank&vid=GRI&frbg=&vl%28freeText0%29=getty_newbooks&scp.scps=scope%3A%28GETTY_NEWBOOKS%29%2Cscope%3A%28GRI_RA%29&vl%2880431211UI1%29=all_items&vl%281UIStartWith0%29=contains&vl%2821781791UI0%29=any&vl%2821781791UI0%29=title&vl%2821781791UI0%29=any
+**Working New Books List:** http://primo.getty.edu/primo_library/libweb/action/search.do?fn=search&ct=search&initialSearch=true&mode=Basic&tab=all_gri&indx=1&dum=true&srt=rank&vid=GRI&frbg=&vl%28freeText0%29=getty_newbooks&scp.scps=scope%3A%28GETTY_NEWBOOKS%29%2Cscope%3A%28GRI_RA%29&vl%2880431211UI1%29=all_items&vl%281UIStartWith0%29=contains&vl%2821781791UI0%29=any&vl%2821781791UI0%29=title&vl%2821781791UI0%29=any
 
 Our process is outlined in the steps below:
 
