@@ -1,38 +1,38 @@
 Step 5: Customize the Primo Back Office:
 
-> (a) Create a new file splitter.
+> (a) Create a new [file splitter](https://cloud.githubusercontent.com/assets/15346304/10766676/cbb34790-7c95-11e5-826c-92d7b7c5301c.png).
 
-> (b) Modify the file splitter parameters.
+> (b) Modify the [file splitter parameters](https://cloud.githubusercontent.com/assets/15346304/10766690/d787ec4c-7c95-11e5-8346-d2684e56055a.png).
 
-> (c) Create a new data source.
+> (c) Create a new [data source](https://cloud.githubusercontent.com/assets/15346304/10766552/5423125a-7c95-11e5-82d5-104dc1ac2a88.png).
 
-> (d) Create a copy of your existing Alma normalization rules and customize:
+> (d) Create a [copy](https://cloud.githubusercontent.com/assets/15346304/10766730/119cbbba-7c96-11e5-82a5-f41d7f7b6a51.png) of your existing Alma normalization rules and customize:
 
-> > a. Disable the control_alma_id normalization rule.
+> > a. Disable the [control_alma_id](https://cloud.githubusercontent.com/assets/15346304/10766626/988c334a-7c95-11e5-83d9-50dd437136e1.png) normalization rule.
 
-> > b. Customize the display_source normalization rule.
+> > b. Customize the [display_source](https://cloud.githubusercontent.com/assets/15346304/10766662/bee6bf38-7c95-11e5-8bef-f0ac42419935.png) normalization rule.
 
-> > c. Customize the local display normalization rule.
+> > c. Customize the [local display](https://cloud.githubusercontent.com/assets/15346304/10766700/e2b81ccc-7c95-11e5-93db-94217e08af6e.png) normalization rule.
 
-> > d. Disable the display persistent link normalization rule.
+> > d. Disable the [display persistent link](https://cloud.githubusercontent.com/assets/15346304/10766640/a65f32ce-7c95-11e5-9b08-de10074aca02.png) normalization rule.
 
-> > e. Disable the local link normalization rule.
+> > e. Disable the [local link](https://cloud.githubusercontent.com/assets/15346304/10766652/b3d74f2c-7c95-11e5-8708-97ae18c09ccc.png) normalization rule.
 
-> > f. Customize the local search normalization rule.
+> > f. Customize the [local search](https://cloud.githubusercontent.com/assets/15346304/10766720/04f99ad6-7c96-11e5-9ff8-2a6655172679.png) normalization rule.
 
-> > g. Customize the search_scope normalization rule.
+> > g. Customize the [search_scope](https://cloud.githubusercontent.com/assets/15346304/10766771/3edc0a36-7c96-11e5-964a-66a1068a2173.png) normalization rule.
 
-> > h. Customize the local facet normalization rule.
+> > h. Customize the [local facet](https://cloud.githubusercontent.com/assets/15346304/10766706/edef9d04-7c95-11e5-99b3-262c254c66bd.png) normalization rule.
 
-> (e) Create a load pipe.
+> (e) Create a [load pipe](https://cloud.githubusercontent.com/assets/15346304/10766709/f8d076bc-7c95-11e5-9933-6510b9760b28.png).
 
-> (f) Create a delete pipe.
+> (f) Create a [delete pipe](https://cloud.githubusercontent.com/assets/15346304/10766610/8b7df59e-7c95-11e5-8823-ebac1c10a069.png).
 
-> (g) Schedule the load and delete pipes.
+> (g) [Schedule](https://cloud.githubusercontent.com/assets/15346304/10766763/34176e9c-7c96-11e5-8b93-6dd3ba8e128d.png) the load and delete pipes.
 
-> (h) Create a new scope value.
+> (h) Create a new [scope value](https://cloud.githubusercontent.com/assets/15346304/10766743/1f342524-7c96-11e5-9602-f24086d05b47.png).
 
-> (i) Add the scope value to your default and other search scopes.
+> (i) Add the scope value to your [default](https://cloud.githubusercontent.com/assets/15346304/10766596/7e0c2b2e-7c95-11e5-9e87-22a18c0e4947.png) and [other](https://cloud.githubusercontent.com/assets/15346304/10766755/29957414-7c96-11e5-8d5b-7e0a017fc877.png) search scopes.
 
 Notes: 
 
