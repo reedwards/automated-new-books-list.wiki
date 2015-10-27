@@ -8,21 +8,21 @@ Step 5: Customize Primo Back Office:
 
 > (d) Create a copy of your existing Alma normalization rules and customize:
 
-a. Disable the control_alma_id normalization rule.
+> > a. Disable the control_alma_id normalization rule.
 
-b. Customize the display_source normalization rule.
+> > b. Customize the display_source normalization rule.
 
-c. Customize the local display normalization rule.
+> > c. Customize the local display normalization rule.
 
-d. Disable the display persistent link normalization rule.
+> > d. Disable the display persistent link normalization rule.
 
-e. Disable the local link normalization rule.
+> > e. Disable the local link normalization rule.
 
-f. Customize the local search normalization rule.
+> > f. Customize the local search normalization rule.
 
-g. Customize the search_scope normalization rule.
+> > g. Customize the search_scope normalization rule.
 
-h. Customize the local facet normalization rule.
+> > h. Customize the local facet normalization rule.
 
 (e) Create a load pipe.
 
