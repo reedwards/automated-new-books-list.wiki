@@ -7,11 +7,8 @@ Selected Column:
 
 Filters:
 > "Physical Item Details"."Receiving  Date" is greater than or equal to timestampadd(sql_tsi_day,-7, current_date)
-
 > "Bibliographic Details"."Suppressed From Discovery" is equal to / is in No
-
 > "Bibliographic Details"."Bibliographic Level" is equal to / is in a; m
-
 > Location Code is not equal to / is not in ORDERXREC
 
 
