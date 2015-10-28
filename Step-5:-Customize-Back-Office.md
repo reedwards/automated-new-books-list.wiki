@@ -52,4 +52,4 @@ Notes:
 
 8. For Step 5.g, since ExLibris performs Alma system maintenance on most Sundays, the load and delete pipes are scheduled to run every day, except Sundays.
 
-9. Remember to Deploy All after you make the changes in the Primo Back Office.
+9. Remember to "Deploy All" after you make the changes in the Primo Back Office.
