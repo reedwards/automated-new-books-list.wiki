@@ -4,7 +4,7 @@ Step 5: Customize the Primo Back Office:
 
 > (b) Modify the [file splitter parameters](https://cloud.githubusercontent.com/assets/15346304/10766690/d787ec4c-7c95-11e5-8346-d2684e56055a.png).
 
-> (c) Create a new [data source](https://cloud.githubusercontent.com/assets/15346304/10923849/0929a680-8238-11e5-935d-56c81eef2e62.png).
+> (c) Create a new [data source](https://cloud.githubusercontent.com/assets/15346304/10924048/1cfc25ba-8239-11e5-8c28-14460392a71f.png).
 
 > (d) Create a [copy](https://cloud.githubusercontent.com/assets/15346304/10766730/119cbbba-7c96-11e5-82a5-f41d7f7b6a51.png) of your existing Alma normalization rules and customize:
 
