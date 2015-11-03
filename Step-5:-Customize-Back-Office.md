@@ -12,7 +12,7 @@ Step 5: Customize the Primo Back Office:
 
 > > b. Customize the [display_source](https://cloud.githubusercontent.com/assets/15346304/10766662/bee6bf38-7c95-11e5-8bef-f0ac42419935.png) normalization rule.
 
-> > c. Customize the [local display](https://cloud.githubusercontent.com/assets/15346304/10766700/e2b81ccc-7c95-11e5-93db-94217e08af6e.png) normalization rule.
+> > c. Customize the [local display](https://cloud.githubusercontent.com/assets/15346304/10923849/0929a680-8238-11e5-935d-56c81eef2e62.png) normalization rule.
 
 > > d. Disable the [display persistent link](https://cloud.githubusercontent.com/assets/15346304/10766640/a65f32ce-7c95-11e5-9b08-de10074aca02.png) normalization rule.
 
