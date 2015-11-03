@@ -32,7 +32,7 @@ Step 5: Customize the Primo Back Office:
 
 > (h) Create a new [scope value](https://cloud.githubusercontent.com/assets/15346304/10766743/1f342524-7c96-11e5-9602-f24086d05b47.png).
 
-> (i) Add the scope value to your [default](https://cloud.githubusercontent.com/assets/15346304/10766596/7e0c2b2e-7c95-11e5-9e87-22a18c0e4947.png) and [other](https://cloud.githubusercontent.com/assets/15346304/10766755/29957414-7c96-11e5-8d5b-7e0a017fc877.png) search scopes.
+> (i) Add the scope value to your [default](https://cloud.githubusercontent.com/assets/15346304/10766596/7e0c2b2e-7c95-11e5-9e87-22a18c0e4947.png) and [New Books](https://cloud.githubusercontent.com/assets/15346304/10923644/f9ce10aa-8236-11e5-9a7a-0fe7bdca51f1.png) search scopes.
 
 Notes: 
 
