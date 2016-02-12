@@ -46,7 +46,7 @@ Notes:
 
 5. For Steps 5.d.c, 5.d.f, 5.d.h, we you will need to modify your display (lds), search (lsr), and facet (lfc) conditions as to what MARC field you use to receive titles.  We used lds38, lsr38, and lfc38 and use conditions to add our catalogers’ initials to MARC field 936, subfield c.  We also write a transformation constant to the records to add the phrase, “All Books Received in the Last 7 Days”
 
-6. For Step 5.d.g, in addition to using a condition to add our catalogers’ initials to MARC field 936, subfield c, we write a transformation constant search_scope to add the phrase, “GETTY_NEWBOOKS”, so we can letter add the search scope value to our view.
+6. For Step 5.d.g, in addition to using a condition to add our catalogers’ initials to MARC field 936, subfield c, we write a transformation constant search_scope to add the phrase, “GETTY_NEWBOOKS”, so we can latter add the search scope value to our view.
 
 7. For Step 5.e, the Source Directory in the load pipe screenshot is a bit truncated and refers to this directory: /exlibris/primo/newTitles/newBooks
 
