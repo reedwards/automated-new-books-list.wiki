@@ -1,1 +1,1 @@
-**ELUNA 2016:** <br>[Automated New Books List for Primo](https://github.com/reedwards/automated-new-books-list/files/133053/New_Books_List.pptx)
+**ELUNA 2016:** <br>[Automated New Books List for Primo](https://github.com/reedwards/automated-new-books-list/files/133094/ELUNA_2016_Presentation-Automated_New_Books_List_for_Primo.ppt)
