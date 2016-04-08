@@ -24,6 +24,8 @@ Step 5: Customize the Primo Back Office:
 
 > > h. Customize the [local facet](https://cloud.githubusercontent.com/assets/15346304/10923978/ac11ac12-8238-11e5-88a4-d695d5afaaa2.png) normalization rule.
 
+> > i. Double-Check DEDUP c5/f20 Normalization Rules to make sure that they dedup on the Alma MMS ID in the 001.
+
 > (e) Create a [load pipe](https://cloud.githubusercontent.com/assets/15346304/10766709/f8d076bc-7c95-11e5-9933-6510b9760b28.png).
 
 > (f) Create a [delete pipe](https://cloud.githubusercontent.com/assets/15346304/10766610/8b7df59e-7c95-11e5-8823-ebac1c10a069.png).
@@ -52,4 +54,6 @@ Notes:
 
 8. For Step 5.g, since ExLibris performs Alma system maintenance on most Sundays, the load and delete pipes are scheduled to run every day, except Sundays.
 
-9. Remember to "Deploy All" after you make the changes in the Primo Back Office.
+9. For Step 5.i, while Primo OTB may already be set up to DEDUP on the Alma MMSID in the 001 in the c5 and f20 normalization rules, make sure that this is the case; otherwise the new books won’t dedup correctly.
+
+10. Remember to "Deploy All" after you make the changes in the Primo Back Office.
