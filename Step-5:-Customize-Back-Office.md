@@ -24,7 +24,7 @@ Step 5: Customize the Primo Back Office:
 
 > > h. Customize the [local facet](https://cloud.githubusercontent.com/assets/15346304/10923978/ac11ac12-8238-11e5-88a4-d695d5afaaa2.png) normalization rule.
 
-> > i. Double-Check DEDUP [c5](https://cloud.githubusercontent.com/assets/15346304/14391967/db23b94e-fd73-11e5-8726-26926c7c4ef8.png)/f20 normalization rules to make sure that they dedup on the Alma MMS ID in the 001.
+> > i. Double-Check DEDUP [c5](https://cloud.githubusercontent.com/assets/15346304/14391967/db23b94e-fd73-11e5-8726-26926c7c4ef8.png) / [f20](https://cloud.githubusercontent.com/assets/15346304/14391976/ea386da8-fd73-11e5-811e-4fefda098772.png) normalization rules to make sure that they dedup on the Alma MMS ID in the 001.
 
 > (e) Create a [load pipe](https://cloud.githubusercontent.com/assets/15346304/10766709/f8d076bc-7c95-11e5-9933-6510b9760b28.png).
 
