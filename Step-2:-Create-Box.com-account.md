@@ -8,5 +8,6 @@ Step 2: Create a Business or Enterprise Box.com account: https://www.box.com/pri
 
 Notes:
 
-1. FTP is available to Business and Enterprise accounts for bulk migration of data: https://community.box.com/t5/Managing-Your-Content/Using-Box-with-FTP/ta-p/312  
+1. FTP is available to Business and Enterprise accounts for bulk migration of data: https://community.box.com/t5/Managing-Your-Content/Using-Box-with-FTP/ta-p/312 
+ 
 2. At the Getty, we use an Enterprise version of Box.com, but you can create a Business Box.com account: https://www.box.com/business/
