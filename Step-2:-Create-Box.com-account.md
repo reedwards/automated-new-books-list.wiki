@@ -1,4 +1,6 @@
-Step 2: Make sure that you have a Business or Enterprise Box.com account: https://www.box.com/business/ (Disregard this step if you are using the Alma Analytics API to retrieve less than 1000 received books in the last 7 days.)  If you are using a Business or Enterprise Box.com account:
+Step 2: Make sure that you have a Business or Enterprise Box.com account: https://www.box.com/business/ (Disregard this step if you are using the Alma Analytics API to retrieve less than 1000 received books in the last 7 days.)  
+
+If you are using a Business or Enterprise Box.com account:
 
 > (a). Login to your account: https://app.box.com/login 
 
