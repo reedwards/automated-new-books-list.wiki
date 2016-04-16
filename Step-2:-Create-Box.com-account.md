@@ -1,4 +1,4 @@
-Step 2: Create a Business or Enterprise Box.com account: https://www.box.com/pricing/ After you create your box.com account:
+Step 2: Create a Business or Enterprise Box.com account: https://www.box.com/business/ After you create your box.com account:
 
 > (a). Login to your account: https://app.box.com/login 
 
