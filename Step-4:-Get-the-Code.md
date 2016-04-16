@@ -39,6 +39,6 @@ Notes:
 
 5. In analysis2bibs.sh, you will need to replace {your_api_key} with your Alma API key.
 
-6. Initially, when we created analysis2bibs.sh, we encountered a bug in the Alma Analytics API/Oracle BI which sometimes prevented us from retrieving the list of Alma MMSIDs when using the Alma Analytics API (reference case #00103091).  So, we decided to retrieve the Alma MMSIDs from Box.com instead.  However, we added commented out code in analysis2bibs.sh, should ExLibris fix this bug in the future.
+6. Initially, when we created analysis.sh, we encountered a bug in the Alma Analytics API/Oracle BI which prevented us from retrieving the list of Alma MMSIDs when using the Alma Analytics API (reference case #00103091). So, we decided to retrieve the Alma MMSIDs from Box.com instead. However, we added commented out code in analysis2bibs.sh, thinking that ExLibris might fix this bug in the future.  ExLibris did indeed fix the bug in the Alma February 2016 Release, but we decided to keep using Box.com because the maximum number of MMSIDs which can be retrieved per the Alma Analytics API call is 1000 and we didn't want to be involved with complicated multiple API calls, resumption tokens, loops, python scripts, etc...
 
 7. Your file pathing may be different than ours, but make sure that you have absolute, full paths in your scripts if you’re adding your scripts to the Primo crontab.
