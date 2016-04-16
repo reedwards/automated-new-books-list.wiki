@@ -1,4 +1,4 @@
-Step 2: Create a Business or Enterprise Box.com account: https://www.box.com/business/ After you create your box.com account:
+Step 2: Make sure that you have a Business or Enterprise Box.com account: https://www.box.com/business/ (Disregard this step if you are using the Alma Analytics API to retrieve less than 1000 received books in the last 7 days.)  If you are using a Business or Enterprise Box.com account:
 
 > (a). Login to your account: https://app.box.com/login 
 
@@ -11,3 +11,5 @@ Notes:
 1. FTP is available to Business and Enterprise accounts for bulk migration of data: https://community.box.com/t5/Managing-Your-Content/Using-Box-with-FTP/ta-p/312 
  
 2. At the Getty, we use an Enterprise version of Box.com, but you can create a Business Box.com account: https://www.box.com/business/
+
+3. In lieu of using a Business or Enterprise Box.com account, you can use the Alma Analytics API to retrieve less than 1000 received books in the last 7 days.
