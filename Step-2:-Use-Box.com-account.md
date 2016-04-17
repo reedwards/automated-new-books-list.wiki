@@ -14,4 +14,4 @@ Notes:
  
 2. At the Getty, we use an Enterprise version of Box.com, but you can create a Business Box.com account: https://www.box.com/business/
 
-3. In lieu of using a Business or Enterprise Box.com account, you can use the Alma Analytics API to retrieve less than 1000 received books in the last 7 days.
+3. In lieu of using a Business or Enterprise Box.com account, you can use an Alma Analytics API call to retrieve less than 1000 received books in the last X days.
