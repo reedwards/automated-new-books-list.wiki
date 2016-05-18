@@ -21,4 +21,4 @@ Notes:
 
 2. You will need to replace {your_institution} with your institution.
 
-3. Our Local Param 4 is set to MARC field 935, subfield a.
+3. Our Local Param 4 or Record Control Code is set to MARC field 935, subfield a.
