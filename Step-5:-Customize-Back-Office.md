@@ -20,7 +20,7 @@ Step 5: Customize the Primo Back Office:
 
 > > f. Customize the [local search](https://cloud.githubusercontent.com/assets/15346304/15368172/440560f2-1ce1-11e6-8c58-7fdb195e96be.png) normalization rule.
 
-> > g. Customize the [search_scope](https://cloud.githubusercontent.com/assets/15346304/10766771/3edc0a36-7c96-11e5-964a-66a1068a2173.png) normalization rule.
+> > g. Customize the [search_scope](https://cloud.githubusercontent.com/assets/15346304/15368237/985c1b0a-1ce1-11e6-9e39-84cc6ec73d56.png) normalization rule.
 
 > > h. Customize the [local facet](https://cloud.githubusercontent.com/assets/15346304/10923978/ac11ac12-8238-11e5-88a4-d695d5afaaa2.png) normalization rule.
 
