@@ -22,7 +22,7 @@ Step 5: Customize the Primo Back Office:
 
 > > g. Customize the [search_scope](https://cloud.githubusercontent.com/assets/15346304/15368237/985c1b0a-1ce1-11e6-9e39-84cc6ec73d56.png) normalization rule.
 
-> > h. Customize the [local facet](https://cloud.githubusercontent.com/assets/15346304/10923978/ac11ac12-8238-11e5-88a4-d695d5afaaa2.png) normalization rule.
+> > h. Customize the [local facet](https://cloud.githubusercontent.com/assets/15346304/15368291/e691c608-1ce1-11e6-8cd2-72f723b5c221.png) normalization rule.
 
 > > i. Double-check dedup [c5](https://cloud.githubusercontent.com/assets/15346304/14392100/a8364a46-fd74-11e5-98c1-e86946f9ed28.png) / [f20](https://cloud.githubusercontent.com/assets/15346304/14392126/c608a208-fd74-11e5-9286-cf0494c3aa38.png) normalization rules to make sure that they dedup on the Alma MMS ID in the 001.
 
