@@ -18,7 +18,7 @@ Step 5: Customize the Primo Back Office:
 
 > > e. Disable the [local link](https://cloud.githubusercontent.com/assets/15346304/10766652/b3d74f2c-7c95-11e5-8708-97ae18c09ccc.png) normalization rule.
 
-> > f. Customize the [local search](https://cloud.githubusercontent.com/assets/15346304/10923683/4869dd3e-8237-11e5-8769-1968d6223802.png) normalization rule.
+> > f. Customize the [local search](https://cloud.githubusercontent.com/assets/15346304/15368172/440560f2-1ce1-11e6-8c58-7fdb195e96be.png) normalization rule.
 
 > > g. Customize the [search_scope](https://cloud.githubusercontent.com/assets/15346304/10766771/3edc0a36-7c96-11e5-964a-66a1068a2173.png) normalization rule.
 
