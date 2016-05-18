@@ -1,4 +1,4 @@
-Step 1: Create the [Alma Analysis](https://cloud.githubusercontent.com/assets/15346304/10766435/cdab72c6-7c94-11e5-83bb-67458eb80415.png):
+Step 1: Create the [Alma Analysis](https://cloud.githubusercontent.com/assets/15346304/15367945/320b4d5e-1ce0-11e6-9cb7-229e9354af42.png):
 
 https://api-na.hosted.exlibrisgroup.com/almaws/v1/analytics/reports?path=/shared/{your_institution}/Reports/booksReceived
 
