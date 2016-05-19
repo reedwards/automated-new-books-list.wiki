@@ -24,7 +24,7 @@ Step 5: Customize the Primo Back Office:
 
 > > h. Customize the [local facet](https://cloud.githubusercontent.com/assets/15346304/15368291/e691c608-1ce1-11e6-8cd2-72f723b5c221.png) normalization rule.
 
-> > i. Double-check dedup [c5](https://cloud.githubusercontent.com/assets/15346304/14392100/a8364a46-fd74-11e5-98c1-e86946f9ed28.png) / [f20](https://cloud.githubusercontent.com/assets/15346304/14392126/c608a208-fd74-11e5-9286-cf0494c3aa38.png) normalization rules to make sure that they dedup on the Alma MMS ID in the 001.
+> > i. Double-check dedup [c1](https://cloud.githubusercontent.com/assets/15346304/15403795/8026f928-1daf-11e6-95e5-b025d00dd3f3.png), [c2](https://cloud.githubusercontent.com/assets/15346304/15403808/8b74687e-1daf-11e6-9b42-8d0a1df28160.png), [c3](https://cloud.githubusercontent.com/assets/15346304/15403820/93d09b5a-1daf-11e6-9bdf-9d359283ba98.png), [c5](https://cloud.githubusercontent.com/assets/15346304/14392100/a8364a46-fd74-11e5-98c1-e86946f9ed28.png) / [f20](https://cloud.githubusercontent.com/assets/15346304/14392126/c608a208-fd74-11e5-9286-cf0494c3aa38.png) normalization rules to make sure that they dedup on the Alma MMS ID in the 001.
 
 > (e) Create a [load pipe](https://cloud.githubusercontent.com/assets/15346304/10766709/f8d076bc-7c95-11e5-9933-6510b9760b28.png).
 
