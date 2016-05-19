@@ -54,6 +54,6 @@ Notes:
 
 8. For Step 5.g, since ExLibris performs Alma system maintenance on most Sundays, the load and delete pipes are scheduled to run every day, except Sundays.
 
-9. For Step 5.i, while Primo OTB may already be set up to DEDUP on the Alma MMSID in the 001 in the c5 and f20 normalization rules, make sure that this is the case; otherwise the new books won’t dedup correctly.
+9. For Step 5.i, while Primo OTB may already be set up to DEDUP on the Alma MMSID in the 001 in the c1, c2, c3, c5,  and f20 normalization rules, make sure that this is the case; otherwise the new books won’t dedup correctly.
 
 10. Remember to "Deploy All" after you make the changes in the Primo Back Office.
