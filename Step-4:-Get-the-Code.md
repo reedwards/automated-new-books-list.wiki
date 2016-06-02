@@ -14,7 +14,7 @@ Step 4: Copy the code to /exlibris/primo/newTitles:
 
 > [split.sh](https://github.com/reedwards/automated-new-books-list/blob/master/split.sh)
 
-Add removeBibs.sh, analysis.sh, analysis2bibs.sh, and split.sh to your Primo crontab (We run Primo in a Linux environment and choose to run the scripts every day except Thursdays and Sundays, as Our Getty ITS Department performs system maintenance on Wednesday nights and on most Sundays, ExLibris performs Alma system maintenance. We run the 4 scripts in the early morning.  Of the 4 scripts, removeBibs.sh should run first, followed by the scheduled delete pipe and scheduled Indexing_and_Hotswapping process.  Then, analysis.sh, analysis2bibs.sh, and split.sh should be run.  Then, finally, we run our scheduled load pipe and our Indexing_and_Hotswapping process again.):
+Add removeBibs.sh, analysis.sh, analysis2bibs.sh, and split.sh to your Primo crontab (We run Primo in a Linux environment and choose to run the scripts every day except Thursdays and Sundays, as our Getty ITS Department performs system maintenance on Wednesday nights and on most Sundays, ExLibris performs Alma system maintenance. We run the 4 scripts in the early morning.  Of the 4 scripts, removeBibs.sh should run first, followed by the scheduled delete pipe and scheduled Indexing_and_Hotswapping process.  Then, analysis.sh, analysis2bibs.sh, and split.sh should be run.  Then, finally, we run our scheduled load pipe and our Indexing_and_Hotswapping process again.):
 ###################################
 
 > run the scripts for New Books pipes in Primo
