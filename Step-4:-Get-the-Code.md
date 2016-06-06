@@ -19,7 +19,7 @@ Add removeBibs.sh, analysis.sh, analysis2bibs.sh, and split.sh to your Primo cro
 
 > run the scripts for New Books pipes in Primo
 
-> 00 00 * * 1,2,3,5,6 /exlibris/primo/newTitles/removeBibs.sh
+> 00 00 * * 1,2,3,5,7 /exlibris/primo/newTitles/removeBibs.sh
 
 > 15 00 * * 1,2,3,5,6 /exlibris/primo/newTitles/analysis.sh
 
