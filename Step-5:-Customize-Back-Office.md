@@ -30,7 +30,7 @@ Step 5: Customize the Primo Back Office:
 
 > (f) Create a [delete pipe](https://cloud.githubusercontent.com/assets/15346304/10766610/8b7df59e-7c95-11e5-8823-ebac1c10a069.png).
 
-> (g) [Schedule](https://cloud.githubusercontent.com/assets/15346304/15758389/33bed4be-28bf-11e6-951c-1565ff4ed675.png) the load and delete pipes.
+> (g) [Schedule](https://cloud.githubusercontent.com/assets/15346304/15827677/f3f71684-2bc0-11e6-9340-eba138c3c892.png) the load and delete pipes.
 
 > (h) Create a new [scope value](https://cloud.githubusercontent.com/assets/15346304/10766743/1f342524-7c96-11e5-9602-f24086d05b47.png).
 
